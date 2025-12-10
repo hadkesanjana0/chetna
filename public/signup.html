@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sign Up</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <form id="regForm">
+    <h1>Sign Up</h1>
+
+    <label>Full Name
+      <input type="text" name="name" required />
+    </label>
+
+    <label>Email
+      <input type="email" name="email" required />
+    </label>
+
+    <label>Password
+      <input type="password" name="password" minlength="6" required />
+    </label>
+
+    <label>Phone
+      <input type="tel" name="phone" />
+    </label>
+
+    <button type="submit">Sign Up</button>
+
+    <!-- Message area inside the box -->
+    <p id="msg"></p>
+
+    <!-- Login link inside the box, below button -->
+    <p class="login-link">Already have an account? <a href="login.html">Login</a></p>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

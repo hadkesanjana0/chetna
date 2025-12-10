@@ -1,0 +1,127 @@
+/* ===== Body & Background ===== */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* ===== Container ===== */
+.container {
+    display: flex;
+    justify-content: flex-end; /* Form on right */
+    align-items: center;
+    height: 100%;
+    padding-right: 50px;
+}
+
+/* ===== Form Styling ===== */
+form {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    animation: slideFade 1s ease forwards;
+    opacity: 0;
+}
+
+/* ===== Heading ===== */
+form h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* ===== Labels & Inputs ===== */
+label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    font-weight: 600;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* ===== Button ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #5C6BC0;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #3F51B5;
+}
+
+/* ===== Message ===== */
+#msg {
+    margin-top: 12px;
+    font-size: 14px;
+    color: red;
+    text-align: center;
+}
+
+/* ===== Login Link inside the box ===== */
+.login-link {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+}
+
+.login-link a {
+    color: #5C6BC0;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Animation ===== */
+@keyframes slideFade {
+    0% {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 768px) {
+    .container {
+        justify-content: center;
+        padding-right: 20px;
+    }
+
+    form {
+        width: 90%;
+        padding: 30px 20px;
+    }
+}
